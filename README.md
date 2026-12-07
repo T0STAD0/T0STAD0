@@ -4,7 +4,7 @@ Estudiante de Ingeniería en Computación en la UNAM (FES Aragón), enfocado en 
 
 - 🌱 Actualmente desarrollando aplicaciones web en Java (Apache Tomcat / Maven) y entornos interactivos en Unity.
 - 💻 Experiencia previa con Python, Verilog (FPGA), C# y contenedores Docker.
-- 📫 Cómo contactarme: [tu-correo@ejemplo.com](kevincabra04@gmail.com) | [LinkedIn](https://linkedin.com/in/tu-usuario)
+- 📫 Cómo contactarme: [kevincabra04@gmail.com](kevincabra04@gmail.com) | [LinkedIn](https://linkedin.com/in/tu-usuario)
 
 ---
 
